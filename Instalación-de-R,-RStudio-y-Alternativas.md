@@ -17,7 +17,7 @@
 
 # Instalación de RStudio
 
-## Windows:
+## Windows
 1. Descarga el archivo de instalación desde el siguiente [link](https://download1.rstudio.org/electron/windows/RStudio-2023.03.0-386.exe)
 
 ## MacOS
